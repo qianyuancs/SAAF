@@ -1,0 +1,18 @@
+{
+  "image_size": 256,
+  "batch_size": 8,
+  "epochs": 30,
+  "lr": 5e-05,
+  "weight_decay": 0.0001,
+  "num_workers": 4,
+  "base": 48,
+  "grad_clip": 1.0,
+  "log_interval": 20,
+  "teacher_threshold": 0.25,
+  "sem_weight": 0.5,
+  "seed": 0,
+  "variant": "conditioned",
+  "pos_weight": 0.35,
+  "neg_weight": 0.65,
+  "dice_weight": 0.5
+}

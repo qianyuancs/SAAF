@@ -1,0 +1,229 @@
+{
+  "background_id": 0,
+  "palette_source": "IGNF/FLAIR-1 official palette",
+  "class_names": [
+    "building",
+    "pervious surface",
+    "impervious surface",
+    "bare soil",
+    "water",
+    "coniferous",
+    "deciduous",
+    "brushwood",
+    "vineyard",
+    "herbaceous vegetation",
+    "agricultural land",
+    "plowed land",
+    "swimming pool",
+    "snow",
+    "clear cut",
+    "mixed",
+    "ligneous",
+    "greenhouse",
+    "other"
+  ],
+  "class_to_id": {
+    "building": 1,
+    "pervious surface": 2,
+    "impervious surface": 3,
+    "bare soil": 4,
+    "water": 5,
+    "coniferous": 6,
+    "deciduous": 7,
+    "brushwood": 8,
+    "vineyard": 9,
+    "herbaceous vegetation": 10,
+    "agricultural land": 11,
+    "plowed land": 12,
+    "swimming pool": 13,
+    "snow": 14,
+    "clear cut": 15,
+    "mixed": 16,
+    "ligneous": 17,
+    "greenhouse": 18,
+    "other": 19
+  },
+  "official_hex": {
+    "building": "#db0e9a",
+    "pervious surface": "#938e7b",
+    "impervious surface": "#f80c00",
+    "bare soil": "#a97101",
+    "water": "#1553ae",
+    "coniferous": "#194a26",
+    "deciduous": "#46e483",
+    "brushwood": "#f3a60d",
+    "vineyard": "#660082",
+    "herbaceous vegetation": "#55ff00",
+    "agricultural land": "#fff30d",
+    "plowed land": "#e4df7c",
+    "swimming pool": "#3de6eb",
+    "snow": "#ffffff",
+    "clear cut": "#8ab3a0",
+    "mixed": "#6b714f",
+    "ligneous": "#c5dc42",
+    "greenhouse": "#9999ff",
+    "other": "#000000"
+  },
+  "aliases": {
+    "building": "building",
+    "house": "building",
+    "houses": "building",
+    "structure": "building",
+    "structures": "building",
+    "pervious surface": "pervious surface",
+    "pervious": "pervious surface",
+    "impervious surface": "impervious surface",
+    "impervious": "impervious surface",
+    "road": "impervious surface",
+    "roads": "impervious surface",
+    "pavement": "impervious surface",
+    "asphalt": "impervious surface",
+    "street": "impervious surface",
+    "road/pavement/asphalt/street": "impervious surface",
+    "bare soil": "bare soil",
+    "bareland": "bare soil",
+    "bare land": "bare soil",
+    "soil": "bare soil",
+    "water": "water",
+    "coniferous": "coniferous",
+    "coniferous forest": "coniferous",
+    "coniferous trees": "coniferous",
+    "deciduous": "deciduous",
+    "deciduous forest": "deciduous",
+    "deciduous trees": "deciduous",
+    "brushwood": "brushwood",
+    "shrubs": "brushwood",
+    "shrub": "brushwood",
+    "bushes": "brushwood",
+    "shrubs/brushwood/bushes": "brushwood",
+    "vineyard": "vineyard",
+    "herbaceous vegetation": "herbaceous vegetation",
+    "grass": "herbaceous vegetation",
+    "grassland": "herbaceous vegetation",
+    "vegetation/grass/meadow": "herbaceous vegetation",
+    "meadow": "herbaceous vegetation",
+    "agricultural land": "agricultural land",
+    "agriculture": "agricultural land",
+    "farmland": "agricultural land",
+    "plowed land": "plowed land",
+    "ploughed land": "plowed land",
+    "swimming pool": "swimming pool",
+    "swimming_pool": "swimming pool",
+    "pool": "swimming pool",
+    "snow": "snow",
+    "clear cut": "clear cut",
+    "clearcut": "clear cut",
+    "mixed": "mixed",
+    "mixed forest": "mixed",
+    "forest": "mixed",
+    "forest/trees/woodland": "mixed",
+    "trees": "mixed",
+    "tree": "mixed",
+    "woodland": "mixed",
+    "ligneous": "ligneous",
+    "greenhouse": "greenhouse",
+    "other": "other"
+  },
+  "palette": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      219,
+      14,
+      154
+    ],
+    [
+      147,
+      142,
+      123
+    ],
+    [
+      248,
+      12,
+      0
+    ],
+    [
+      169,
+      113,
+      1
+    ],
+    [
+      21,
+      83,
+      174
+    ],
+    [
+      25,
+      74,
+      38
+    ],
+    [
+      70,
+      228,
+      131
+    ],
+    [
+      243,
+      166,
+      13
+    ],
+    [
+      102,
+      0,
+      130
+    ],
+    [
+      85,
+      255,
+      0
+    ],
+    [
+      255,
+      243,
+      13
+    ],
+    [
+      228,
+      223,
+      124
+    ],
+    [
+      61,
+      230,
+      235
+    ],
+    [
+      255,
+      255,
+      255
+    ],
+    [
+      138,
+      179,
+      160
+    ],
+    [
+      107,
+      113,
+      79
+    ],
+    [
+      197,
+      220,
+      66
+    ],
+    [
+      153,
+      153,
+      255
+    ],
+    [
+      0,
+      0,
+      0
+    ]
+  ]
+}

@@ -1,0 +1,6 @@
+test_no_benchmark_tasks_produces_no_fabricated_or_nan_metric (test_tcl_empty_evaluation.EmptyTCLEvaluationTests.test_no_benchmark_tasks_produces_no_fabricated_or_nan_metric) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.005s
+
+OK

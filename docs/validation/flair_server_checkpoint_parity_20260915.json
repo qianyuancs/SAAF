@@ -1,0 +1,160 @@
+{
+  "source_attachment_sha256": "e7994bf7ee1010f7880fac513f423c36ec20d4e524690ed3fca63d8b7f0a6aca",
+  "mapping_evidence": "Fixed sequential full then plain calls in tools/verify_flair_on_server.sh",
+  "server_report_directory": "/root/autodl-tmp/SAAF_release_candidate/outputs/verification/flair.jtMmrAr5",
+  "distinct_samples": 8,
+  "checkpoint_sample_combinations": 16,
+  "scope": "CPU model parity on selected real inputs; full test set evaluation pending. Both implementations receive inputs from the same pair_tensor function.",
+  "reports": [
+    {
+      "checkpoint_role": "full_conditioned",
+      "report": {
+        "torch": "1.13.1+cu117",
+        "numpy": "1.26.4",
+        "device": "cpu",
+        "synthetic": {
+          "conditioned": {
+            "binary": 0.0,
+            "coarse_binary": 0.0,
+            "sem1": 0.0,
+            "sem2": 0.0
+          },
+          "plain": {
+            "binary": 0.0,
+            "coarse_binary": 0.0,
+            "sem1": 0.0,
+            "sem2": 0.0
+          }
+        },
+        "loss_max_error": 0.0,
+        "metric_cases": 256,
+        "checkpoint_samples": {
+          "Z10_UU_IMG_009659": {
+            "binary": 0.0,
+            "coarse_binary": 0.0,
+            "sem1": 0.0,
+            "sem2": 0.0
+          },
+          "TDBI30K_IMG_033338": {
+            "binary": 0.0,
+            "coarse_binary": 0.0,
+            "sem1": 0.0,
+            "sem2": 0.0
+          },
+          "TDBI30K_IMG_032428": {
+            "binary": 0.0,
+            "coarse_binary": 0.0,
+            "sem1": 0.0,
+            "sem2": 0.0
+          },
+          "TDBI30K_IMG_027658": {
+            "binary": 0.0,
+            "coarse_binary": 0.0,
+            "sem1": 0.0,
+            "sem2": 0.0
+          },
+          "TDBI30K_IMG_036146": {
+            "binary": 0.0,
+            "coarse_binary": 0.0,
+            "sem1": 0.0,
+            "sem2": 0.0
+          },
+          "Z16_AU_IMG_061237": {
+            "binary": 0.0,
+            "coarse_binary": 0.0,
+            "sem1": 0.0,
+            "sem2": 0.0
+          },
+          "TDBI30K_IMG_044584": {
+            "binary": 0.0,
+            "coarse_binary": 0.0,
+            "sem1": 0.0,
+            "sem2": 0.0
+          },
+          "TDBI30K_IMG_040960": {
+            "binary": 0.0,
+            "coarse_binary": 0.0,
+            "sem1": 0.0,
+            "sem2": 0.0
+          }
+        },
+        "status": "PASS"
+      }
+    },
+    {
+      "checkpoint_role": "dtcl_plain",
+      "report": {
+        "torch": "1.13.1+cu117",
+        "numpy": "1.26.4",
+        "device": "cpu",
+        "synthetic": {
+          "conditioned": {
+            "binary": 0.0,
+            "coarse_binary": 0.0,
+            "sem1": 0.0,
+            "sem2": 0.0
+          },
+          "plain": {
+            "binary": 0.0,
+            "coarse_binary": 0.0,
+            "sem1": 0.0,
+            "sem2": 0.0
+          }
+        },
+        "loss_max_error": 0.0,
+        "metric_cases": 256,
+        "checkpoint_samples": {
+          "Z10_UU_IMG_009659": {
+            "binary": 0.0,
+            "coarse_binary": 0.0,
+            "sem1": 0.0,
+            "sem2": 0.0
+          },
+          "TDBI30K_IMG_033338": {
+            "binary": 0.0,
+            "coarse_binary": 0.0,
+            "sem1": 0.0,
+            "sem2": 0.0
+          },
+          "TDBI30K_IMG_032428": {
+            "binary": 0.0,
+            "coarse_binary": 0.0,
+            "sem1": 0.0,
+            "sem2": 0.0
+          },
+          "TDBI30K_IMG_027658": {
+            "binary": 0.0,
+            "coarse_binary": 0.0,
+            "sem1": 0.0,
+            "sem2": 0.0
+          },
+          "TDBI30K_IMG_036146": {
+            "binary": 0.0,
+            "coarse_binary": 0.0,
+            "sem1": 0.0,
+            "sem2": 0.0
+          },
+          "Z16_AU_IMG_061237": {
+            "binary": 0.0,
+            "coarse_binary": 0.0,
+            "sem1": 0.0,
+            "sem2": 0.0
+          },
+          "TDBI30K_IMG_044584": {
+            "binary": 0.0,
+            "coarse_binary": 0.0,
+            "sem1": 0.0,
+            "sem2": 0.0
+          },
+          "TDBI30K_IMG_040960": {
+            "binary": 0.0,
+            "coarse_binary": 0.0,
+            "sem1": 0.0,
+            "sem2": 0.0
+          }
+        },
+        "status": "PASS"
+      }
+    }
+  ]
+}

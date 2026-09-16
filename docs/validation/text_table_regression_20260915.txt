@@ -1,0 +1,6 @@
+test_export_keeps_model_when_eval_returns_none (test_text_table.TextTableTests.test_export_keeps_model_when_eval_returns_none) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.036s
+
+OK

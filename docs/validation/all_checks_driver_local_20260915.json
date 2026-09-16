@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "checks": [
+    "Balanced real-sample selection preserves splits and strips training GT paths",
+    "Actual WebDataset CLI builds and validates 8 synthetic image-text records",
+    "Teacher exact-match check passes equal maps and rejects altered maps",
+    "Checkpoint validation rejects absent optimizer updates",
+    "Failure isolation and aggregate status work",
+    "Stage timeout terminates the launched process and reports code 124"
+  ],
+  "scope": "Local driver/fixture checks; real CUDA training stages await server execution"
+}

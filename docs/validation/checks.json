@@ -1,0 +1,29 @@
+{
+  "train": {
+    "returncode": 0
+  },
+  "evaluate": {
+    "returncode": 0
+  },
+  "predict": {
+    "returncode": 0
+  },
+  "pseudo": {
+    "returncode": 0
+  },
+  "text-table": {
+    "returncode": 0
+  },
+  "adapt": {
+    "returncode": 0
+  },
+  "build-webdataset": {
+    "returncode": 0
+  },
+  "unit_tests": {
+    "returncode": 0
+  },
+  "python_files_parsed": 65,
+  "epoch_and_loss_ast_identity": true,
+  "credential_pattern_findings": []
+}

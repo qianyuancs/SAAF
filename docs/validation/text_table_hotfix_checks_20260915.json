@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "checks": [
+    "fix regression: TCL.eval returns None but text feature export succeeds",
+    "installer preserves original file and updates manifest hash",
+    "installer is idempotent",
+    "unrecognized source is left untouched"
+  ],
+  "server_text_export": "pending"
+}

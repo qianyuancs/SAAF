@@ -1,0 +1,22 @@
+{
+  "python": "3.10.20 (main, Jun 11 2026, 15:17:37) [GCC 14.3.0]",
+  "package_versions": {
+    "torch": "1.13.1+cu117",
+    "torchvision": "0.14.1+cu117",
+    "mmcv": null,
+    "mmcv-full": "1.7.0",
+    "omegaconf": "2.2.2",
+    "numpy": "1.26.4",
+    "Pillow": "12.3.0",
+    "tifffile": "2025.5.10",
+    "transformers": "4.34.0",
+    "timm": "0.4.12",
+    "webdataset": "0.1.103",
+    "einops": "0.4.1",
+    "ftfy": "6.1.1",
+    "regex": "2022.6.2",
+    "opencv-python": "5.0.0.93",
+    "scipy": "1.15.2",
+    "tqdm": "4.68.4"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "server_root": "/root/autodl-tmp/TDBi-RSGen-code",
+  "files": [
+    {
+      "file": "auto_genetae_text.py",
+      "server_sha256": "a02af67ff8604fc4a7b0ba65642f7f2eda368977ebe1b31d4cde124ba339364d",
+      "candidate_sha256": "ac34d07f62a915f8e4ed00b33f1bb33e0daff982dd1bc70beef44a2e62489684",
+      "equal_after_newline_normalization": true,
+      "syntax": "PASS",
+      "ast_equal": true
+    },
+    {
+      "file": "generation/controlnet_inpaint.py",
+      "server_sha256": "9ec893ce1a71aad635f2b86c2776506459d0ccc19bdd6266d3a3495c9a4020f3",
+      "candidate_sha256": "9ec893ce1a71aad635f2b86c2776506459d0ccc19bdd6266d3a3495c9a4020f3",
+      "equal_after_newline_normalization": true,
+      "syntax": "PASS",
+      "ast_equal": true
+    },
+    {
+      "file": "generation/diffusion.py",
+      "server_sha256": "095500a5a18822f628b43aafc1c42b11409981abe45b51bad6192fcaeaf0f906",
+      "candidate_sha256": "095500a5a18822f628b43aafc1c42b11409981abe45b51bad6192fcaeaf0f906",
+      "equal_after_newline_normalization": true,
+      "syntax": "PASS",
+      "ast_equal": true
+    },
+    {
+      "file": "generation/pipeline_inpaint.py",
+      "server_sha256": "c69e3c23ca75a09d69a2d00f9dcff0c79adfe99c3c9ef51e71e48768800120b7",
+      "candidate_sha256": "c69e3c23ca75a09d69a2d00f9dcff0c79adfe99c3c9ef51e71e48768800120b7",
+      "equal_after_newline_normalization": true,
+      "syntax": "PASS",
+      "ast_equal": true
+    },
+    {
+      "file": "README.md",
+      "server_sha256": "7261b3b26d77bde9b58e192ec293ddf15de0682d76b6515decc7546c8f2d881a",
+      "candidate_sha256": "c1af657d49a7115141a46334bb64f4d5198c25ba02762b0827f3349a2bca16c1",
+      "equal_after_newline_normalization": true
+    },
+    {
+      "file": "requirements.txt",
+      "server_sha256": "9e3553b0b048ad2900917714b23b0930ce5fb8b16c77cb373f0d08cba3c791df",
+      "candidate_sha256": "468fba4c210e6b89cce3a2e55d37f4e1eb79687bbf1a438b99de04a88787569f",
+      "equal_after_newline_normalization": true
+    },
+    {
+      "file": "src/flair.py",
+      "server_sha256": "08db4e43fb6dffb6518427f6f113f9770585f793917b7bb09df9433c2414d190",
+      "candidate_sha256": "08db4e43fb6dffb6518427f6f113f9770585f793917b7bb09df9433c2414d190",
+      "equal_after_newline_normalization": true,
+      "syntax": "PASS",
+      "ast_equal": true
+    },
+    {
+      "file": "try_text_to_img3.py",
+      "server_sha256": "cd45efb1412ebd3f236dc3dbc4a590794f2965cc1bc7b3dcc8e4830b3ee2fdd8",
+      "candidate_sha256": "f18b9ab6d249aa5599ff27662faa4e2d4337facb0797372085b8ee582a79afaf",
+      "equal_after_newline_normalization": true,
+      "syntax": "PASS",
+      "ast_equal": true
+    }
+  ],
+  "scope": "Eight collected current files match release archive after newline normalization; six Python files parse and match AST. Source parity is not an end-to-end generation test or proof of historical final-dataset provenance.",
+  "search_truncated": true,
+  "input_archive": "SAAF_generation_sources_v2_20260915T150222Z_2gr6bzm8.zip",
+  "input_archive_sha256": "3d7b202c5a4060fd4e1953ff209ac30fa731db8493b0315dc2d83cdc5979c5b1"
+}

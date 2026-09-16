@@ -1,0 +1,9 @@
+{
+  "source": "User-supplied metadata from final Flair agreement pseudo root, 2026-09-15",
+  "sample": "TDBI30K_IMG_032504",
+  "teacher": "spat_tcl_rgb_agreement_v1",
+  "formula": "sqrt(TCL_change * RGB_difference)",
+  "score_smooth": 5,
+  "final_minmax_normalization": false,
+  "binary_is_diagnostic_only": true
+}

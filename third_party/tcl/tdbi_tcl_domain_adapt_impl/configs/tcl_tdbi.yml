@@ -1,0 +1,47 @@
+_base_: "../../configs/tcl.yml"
+
+data:
+  batch_size: 16
+  num_workers: 4
+  dataset:
+    meta:
+      tdbi:
+        type: img_txt_pair
+        path: ./data/tdbi_tcl_wds
+        prefix: tdbi-train-{000000..009999}.tar
+        length: 1000
+    train:
+      - tdbi
+
+  img_aug:
+    deit_aug: true
+    img_size: 224
+    img_scale: [0.35, 1.0]
+    interpolation: bilinear
+    color_jitter: 0.25
+    auto_augment: 'rand-m5-mstd0.5-inc1'
+    re_prob: 0.10
+    re_mode: 'pixel'
+    re_count: 1
+
+train:
+  total_steps: 8000
+  warmup_steps: 800
+  ust_steps: 8000
+  base_lr: 1e-4
+  min_lr: 1e-5
+  weight_decay: 0.05
+  clip_grad: 5.0
+  fp16: true
+  fp16_comm: false
+
+evaluate:
+  task: []
+  eval_freq: 1000
+
+checkpoint:
+  save_topk: 0
+  save_all: false
+
+model_name: "tcl_tdbi"
+tag: "default"

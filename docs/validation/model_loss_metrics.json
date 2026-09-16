@@ -1,0 +1,23 @@
+{
+  "torch": "2.6.0+cpu",
+  "numpy": "2.5.3",
+  "device": "cpu",
+  "synthetic": {
+    "conditioned": {
+      "binary": 0.0,
+      "coarse_binary": 0.0,
+      "sem1": 0.0,
+      "sem2": 0.0
+    },
+    "plain": {
+      "binary": 0.0,
+      "coarse_binary": 0.0,
+      "sem1": 0.0,
+      "sem2": 0.0
+    }
+  },
+  "loss_max_error": 0.0,
+  "metric_cases": 256,
+  "checkpoint_samples": "NOT RUN: no trained checkpoint supplied",
+  "status": "PASS"
+}

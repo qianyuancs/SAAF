@@ -1,0 +1,109 @@
+evaluate:
+  pamr: true
+  bg_thresh: 0.4
+  kp_w: 0.3
+  eval_only: false
+  template: custom
+  task: []
+  t_voc20: segmentation/configs/_base_/datasets/t_pascal_voc12_20.py
+  t_context59: segmentation/configs/_base_/datasets/t_pascal_context59.py
+  voc: segmentation/configs/_base_/datasets/pascal_voc12.py
+  voc20: segmentation/configs/_base_/datasets/pascal_voc12_20.py
+  context: segmentation/configs/_base_/datasets/pascal_context.py
+  context59: segmentation/configs/_base_/datasets/pascal_context59.py
+  coco_stuff: segmentation/configs/_base_/datasets/stuff.py
+  coco_object: segmentation/configs/_base_/datasets/coco.py
+  cityscapes: segmentation/configs/_base_/datasets/cityscapes.py
+  ade20k: segmentation/configs/_base_/datasets/ade20k.py
+  save_logits: null
+  eval_freq: 1000
+_base_: ../../configs/tcl.yml
+data:
+  batch_size: 16
+  pin_memory: true
+  num_workers: 4
+  seed: ${train.seed}
+  dataset:
+    meta:
+      gcc3m:
+        type: img_txt_pair
+        path: ./data/gcc3m
+        prefix: gcc-train-{000000..00347}.tar
+        length: 2881393
+      gcc12m:
+        type: img_txt_pair
+        path: ./data/gcc12m
+        prefix: cc-{000000..001175}.tar
+        length: 11286526
+      tdbi:
+        type: img_txt_pair
+        path: ./data/tdbi_tcl_wds
+        prefix: tdbi-train-{000000..009999}.tar
+        length: 14664
+    train:
+    - tdbi
+  img_aug:
+    deit_aug: true
+    img_size: 224
+    img_scale:
+    - 0.35
+    - 1.0
+    interpolation: bilinear
+    color_jitter: 0.25
+    auto_augment: rand-m5-mstd0.5-inc1
+    re_prob: 0.1
+    re_mode: pixel
+    re_count: 1
+  text_aug: null
+train:
+  start_step: 0
+  total_steps: 8000
+  warmup_steps: 800
+  ust_steps: 8000
+  base_lr: 0.0001
+  weight_decay: 0.05
+  min_lr: 1.0e-05
+  clip_grad: 5.0
+  fp16: true
+  fp16_comm: false
+  seed: 0
+  lr_scheduler:
+    name: cosine
+  optimizer:
+    name: adamw
+    eps: 1.0e-06
+    betas:
+    - 0.9
+    - 0.999
+checkpoint:
+  resume: checkpoints/tcl.pth
+  save_topk: 0
+  save_all: false
+model_name: tcl_tdbi_b16
+output: output/tdbi_tcl_da/full
+tag: full
+print_freq: 20
+seed: 0
+wandb: false
+model:
+  type: TCL
+  clip_model: ViT-B/16
+  ie_freeze: 11
+  ie_ignore_last_attn: true
+  masker:
+    type: Masker
+    decoder:
+      type: GDecoder
+      double: true
+      n_layers: 2
+      kernel_size: 3
+      act: gelu
+      norm: ln
+    sim2mask:
+      init_w: 10.0
+      init_b: -2.5
+      gumbel_tau: 1.0
+      learnable: true
+  tcl_w: 0.1
+  area_w: 0.4
+  tv_w: 1.0

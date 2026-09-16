@@ -1,0 +1,17 @@
+-r ../requirements.txt
+# TCL domain adaptation and pseudo-label generation.
+# mmcv-full 1.7.0 must match the installed PyTorch/CUDA build.
+omegaconf==2.2.2
+timm==0.4.12
+webdataset==0.1.103
+einops==0.4.1
+ftfy==6.1.1
+regex==2022.6.2
+braceexpand==0.1.7
+tqdm>=4.62,<5
+termcolor==1.1.0
+packaging
+setuptools<70
+# Keep MMCV's transitive image dependency compatible with NumPy 1.x / torch 1.13.
+opencv-python==4.11.0.86
+yapf<0.40.2

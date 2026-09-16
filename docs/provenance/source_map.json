@@ -1,0 +1,237 @@
+[
+  {
+    "source": "models/__init__.py",
+    "target": "third_party/tcl/models/__init__.py",
+    "source_sha256": "6ed5c081eed86a537fe3045fec0170d846ed1255b0f358f8cc8c1f05ad0dbb8e"
+  },
+  {
+    "source": "models/builder.py",
+    "target": "third_party/tcl/models/builder.py",
+    "source_sha256": "cbe4058672d8f2ad63f6054836bc2e9ae930f6158e856c6d5e2bc1d85f6eb4ad"
+  },
+  {
+    "source": "models/tcl/__init__.py",
+    "target": "third_party/tcl/models/tcl/__init__.py",
+    "source_sha256": "d8fe99dbd127fa20f5140cabe2a190b18987fdf3d302ae7598730f1c8ff82cb6"
+  },
+  {
+    "source": "models/tcl/clip_builder.py",
+    "target": "third_party/tcl/models/tcl/clip_builder.py",
+    "source_sha256": "eb8eea01ff8691753cd8ef07a4107b06e0f1632c62c6f0b962e1b570ab2e9044"
+  },
+  {
+    "source": "models/tcl/decoders.py",
+    "target": "third_party/tcl/models/tcl/decoders.py",
+    "source_sha256": "ead4d446b4f0e96f4b26f2be8da56aa47c07533305dc37011db936c118d80e56"
+  },
+  {
+    "source": "models/tcl/encoders.py",
+    "target": "third_party/tcl/models/tcl/encoders.py",
+    "source_sha256": "04951557082ca9caf594a8a1f7a884237f23c503540579fcc5b84e0b06280b7f"
+  },
+  {
+    "source": "models/tcl/gumbel.py",
+    "target": "third_party/tcl/models/tcl/gumbel.py",
+    "source_sha256": "8f3e60c0ed2013858d4a96e2a5e5808a14826528c5c82cf0705ac006c8163be1"
+  },
+  {
+    "source": "models/tcl/masker.py",
+    "target": "third_party/tcl/models/tcl/masker.py",
+    "source_sha256": "d54aba9424df00cf1770492aae10b4f7cd1a4592f177601afadd9042128b96c6"
+  },
+  {
+    "source": "models/tcl/mi.py",
+    "target": "third_party/tcl/models/tcl/mi.py",
+    "source_sha256": "da94d65b536bf86cc9f8fa939e3b6b648539ec3b5f5058205de3714462e97581"
+  },
+  {
+    "source": "models/tcl/modules.py",
+    "target": "third_party/tcl/models/tcl/modules.py",
+    "source_sha256": "35f559c563b913a49346ab5a95e788fe77bfffa2c31cdeda197c9a18a0e0d167"
+  },
+  {
+    "source": "models/tcl/pamr.py",
+    "target": "third_party/tcl/models/tcl/pamr.py",
+    "source_sha256": "e43d6ee9df718ee22b21bfaa966fed530f1deea0405297e1de36c6be1a8ab77a"
+  },
+  {
+    "source": "models/tcl/tcl.py",
+    "target": "third_party/tcl/models/tcl/tcl.py",
+    "source_sha256": "8345beb3093a2cc7a87d23a78da5400432af51aecd239f914048eec46361d55c"
+  },
+  {
+    "source": "datasets/__init__.py",
+    "target": "third_party/tcl/datasets/__init__.py",
+    "source_sha256": "d95ec8590749063b04b5f0ddecf1340bfa4ad90f28b46799aa1c31065ad040e1"
+  },
+  {
+    "source": "datasets/builder.py",
+    "target": "third_party/tcl/datasets/builder.py",
+    "source_sha256": "e2446107abe4cc16ba8415a638781f14708d6a48bcda8cb2cd1ced5270a0febc"
+  },
+  {
+    "source": "datasets/collate.py",
+    "target": "third_party/tcl/datasets/collate.py",
+    "source_sha256": "55eaa1490446cebd5792dfe71b3f27e8e3a3ac37413d52e808d7bd5208b26393"
+  },
+  {
+    "source": "datasets/templates.py",
+    "target": "third_party/tcl/datasets/templates.py",
+    "source_sha256": "0d2a4aa8d8f9db166baec95fbfdc91befc8506080372c364358e01f7c2ca25fd"
+  },
+  {
+    "source": "utils/__init__.py",
+    "target": "third_party/tcl/utils/__init__.py",
+    "source_sha256": "182cfcb959625956045a8325808ba3b538d74533fcf06954849273476d0f45d7"
+  },
+  {
+    "source": "utils/checkpoint.py",
+    "target": "third_party/tcl/utils/checkpoint.py",
+    "source_sha256": "6b31044a07b2a6115a4b6f369eba632689e4de420c737aad5f42631f23c152bc"
+  },
+  {
+    "source": "utils/config.py",
+    "target": "third_party/tcl/utils/config.py",
+    "source_sha256": "79824c01500e20fa01f0349833d1eb6680e30a3a9e7a6bc9a734e939e31bc2ff"
+  },
+  {
+    "source": "utils/logger.py",
+    "target": "third_party/tcl/utils/logger.py",
+    "source_sha256": "26e00de55971b9b2ead66534812970e70912120b216da18afb05c68826f17b61"
+  },
+  {
+    "source": "utils/lr_scheduler.py",
+    "target": "third_party/tcl/utils/lr_scheduler.py",
+    "source_sha256": "76b6f9ba77d0d9d1fb9e0b70f04a27cbab922ff73375783c967f6bffde596067"
+  },
+  {
+    "source": "utils/misc.py",
+    "target": "third_party/tcl/utils/misc.py",
+    "source_sha256": "5279ec98c141f3f362fc5c02423b94a7e64057a994e8f57687091b636d3cd3dc"
+  },
+  {
+    "source": "utils/optimizer.py",
+    "target": "third_party/tcl/utils/optimizer.py",
+    "source_sha256": "fed830896dd3556c9c9fc96d30b043cd80979426d38f1607d17a922f6859ed17"
+  },
+  {
+    "source": "sclip/__init__.py",
+    "target": "third_party/tcl/sclip/__init__.py",
+    "source_sha256": "d7930eb290ebed432116795c91473200d098451a94c0aedd4ae0f934f97955e8"
+  },
+  {
+    "source": "sclip/bpe_simple_vocab_16e6.txt.gz",
+    "target": "third_party/tcl/sclip/bpe_simple_vocab_16e6.txt.gz",
+    "source_sha256": "924691ac288e54409236115652ad4aa250f48203de50a9e4722a6ecd48d6804a"
+  },
+  {
+    "source": "sclip/clip.py",
+    "target": "third_party/tcl/sclip/clip.py",
+    "source_sha256": "38706a37ee53c71145ea4f3832624d92ec0095b1d027f84558053cc5d3b699ff"
+  },
+  {
+    "source": "sclip/model.py",
+    "target": "third_party/tcl/sclip/model.py",
+    "source_sha256": "0377b8835caac0a003f8098f8a8336f9fe9f0a24edf578c5643f37579a094e79"
+  },
+  {
+    "source": "sclip/simple_tokenizer.py",
+    "target": "third_party/tcl/sclip/simple_tokenizer.py",
+    "source_sha256": "66e35e1d4529418c95598611b285a1b995ac73480dea8b693ebb68894dcbf7a0"
+  },
+  {
+    "source": "configs/default.yml",
+    "target": "third_party/tcl/configs/default.yml",
+    "source_sha256": "9c240eb192bbca32968284f81782aa69d9ee86602557a92f0a4367b3fe6f0a7b"
+  },
+  {
+    "source": "configs/eval.yml",
+    "target": "third_party/tcl/configs/eval.yml",
+    "source_sha256": "1038bc094c28cbf1408cd69882bbfaac03e1551c57042d1323efec9e4f97ec89"
+  },
+  {
+    "source": "configs/tcl.yml",
+    "target": "third_party/tcl/configs/tcl.yml",
+    "source_sha256": "3438db3bbd9d98b0fe18e2f8143539f8b02a877e5e9b8d508f945cca967f29b7"
+  },
+  {
+    "source": "tdbi_tcl_domain_adapt_impl/configs/tcl_tdbi.yml",
+    "target": "third_party/tcl/tdbi_tcl_domain_adapt_impl/configs/tcl_tdbi.yml",
+    "source_sha256": "085f3fde618583983de55aea1c3f0d80e0d94f66def1ad88b97a2fb16992ef08"
+  },
+  {
+    "source": "tdbi_tcl_domain_adapt_impl/README.md",
+    "target": "third_party/tcl/tdbi_tcl_domain_adapt_impl/README.md",
+    "source_sha256": "0036c16ec388e41a3ef812a6a3eed6468189a8060385a5b7fe7cada3db28ea48"
+  },
+  {
+    "source": "tdbi_tcl_domain_adapt_impl/tools/make_tdbi_tcl_webdataset.py",
+    "target": "third_party/tcl/tdbi_tcl_domain_adapt_impl/tools/make_tdbi_tcl_webdataset.py",
+    "source_sha256": "756c3f29c8fc65bb5db06cdfdc8cfa35bc155ace4421b66413c2734161adb92d"
+  },
+  {
+    "source": "LICENSE",
+    "target": "third_party/tcl/LICENSE",
+    "source_sha256": "67dd7a0b4f00fc4f7c7d4986d615ff6ed760f086abf4eb075396e7572c193c7b"
+  },
+  {
+    "source": "main.py",
+    "target": "third_party/tcl/main.py",
+    "source_sha256": "4e5acfdb246071d44d09329a0cadc64c6a8add1f1a30d9beb24576516d992141"
+  },
+  {
+    "source": "tdbi_tcl_dg_change_localization_impl/tdbi_dg_change/__init__.py",
+    "target": "third_party/tcl/tdbi_tcl_dg_change_localization_impl/tdbi_dg_change/__init__.py",
+    "source_sha256": "027bb6e65b8f05936701582b5b15702e538fd8509a0f61824d7b3032ead70215"
+  },
+  {
+    "source": "tdbi_tcl_dg_change_localization_impl/tdbi_dg_change/data.py",
+    "target": "third_party/tcl/tdbi_tcl_dg_change_localization_impl/tdbi_dg_change/data.py",
+    "source_sha256": "40c2dd1078725d47b06cb1ab439a0a50f5dbf9435c0eec9738c160f52a345586"
+  },
+  {
+    "source": "tdbi_tcl_dg_change_localization_impl/tools/infer_dg_change.py",
+    "target": "third_party/tcl/tdbi_tcl_dg_change_localization_impl/tools/infer_dg_change.py",
+    "source_sha256": "901169c23908f4157e01806c999e225ed4339bdfc0626f579ddc19b6bf567870"
+  },
+  {
+    "source": "tdbi_tcl_pseudo_student_impl/tools/generate_student_pseudo_spat_v1.py",
+    "target": "third_party/tcl/tdbi_tcl_pseudo_student_impl/tools/generate_student_pseudo_spat_v1.py",
+    "source_sha256": "12402f43153149a9ea408a3d824e0e5cc0fa0764eec0383b6580883ff6164e14"
+  },
+  {
+    "source": "tdbi_tcl_pseudo_student_impl/tools/generate_student_pseudo_semantic_only_v1.py",
+    "target": "third_party/tcl/tdbi_tcl_pseudo_student_impl/tools/generate_student_pseudo_semantic_only_v1.py",
+    "source_sha256": "dd35369d1fd7be076a606bf261ee1f6dc795fdc84d55096ab6f231a3e3ab1b2c"
+  },
+  {
+    "source": "tdbi_tcl_pseudo_student_impl/tools/generate_student_pseudo_tcl_only_ablation_v1.py",
+    "target": "third_party/tcl/tdbi_tcl_pseudo_student_impl/tools/generate_student_pseudo_tcl_only_ablation_v1.py",
+    "source_sha256": "abf6a9826e7fc18e8f4bb46843ce9f7d7bfdf4077f2670aaadaa87d4d8bb1275"
+  },
+  {
+    "source": "tdbi_tcl_pseudo_student_impl/tools/generate_student_pseudo_rgb_only_ablation_v1.py",
+    "target": "third_party/tcl/tdbi_tcl_pseudo_student_impl/tools/generate_student_pseudo_rgb_only_ablation_v1.py",
+    "source_sha256": "a3f2c751553adce6b797e8bb50895fcb223a34b6ad0fbfa510338d277f242777"
+  },
+  {
+    "source": "tdbi_tcl_pseudo_student_impl/tools/generate_student_pseudo_arithmetic_ablation_v1.py",
+    "target": "third_party/tcl/tdbi_tcl_pseudo_student_impl/tools/generate_student_pseudo_arithmetic_ablation_v1.py",
+    "source_sha256": "aaaa9df9b93f1e6b30761ee670eec459aaa3344bcb6e20fc393ab0da83aa2063"
+  },
+  {
+    "source": "tdbi_tcl_pseudo_student_impl/tdbi_student/model.py",
+    "target": "saaf/models/backbone.py",
+    "source_sha256": "67cb2a6382b42ce48d4637e1f9544c0a95d797f8d5c73fac7e65af60986aff57"
+  },
+  {
+    "source": "output/tdbi_dg_class_map_flair.json",
+    "target": "configs/class_maps/flair.json",
+    "source_sha256": "30e4269bd635a466e866864a8079a88d1391981b726c064c8a58403c1d3bdccb"
+  },
+  {
+    "source": "output/tdbi_tcl_da/full/config.json",
+    "target": "docs/provenance/tcl_da_effective_config.yaml",
+    "source_sha256": "7066942917256e5c53ceea010938b1c759dcd5d4f7d622c4bac5627604ccd691"
+  }
+]

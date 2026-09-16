@@ -1,0 +1,60 @@
+{
+  "date": "2026-09-15",
+  "evidence": "User-supplied experiment server terminal output",
+  "source_attachment_sha256": "43a4f4e2a2cb034abf34f635c7a0c359c22eb23bd2434451ff168b4ea225895a",
+  "evaluation_device": "cuda (explicit command argument)",
+  "strict_loading": {
+    "missing": 0,
+    "unexpected": 0
+  },
+  "comparisons": {
+    "plain": "All 10 reported metric/area fields and checkpoint SHA-256 exactly match the earlier user-supplied result.",
+    "full": "IoU and F1 match recorded paper values at two decimal places in percent; no claim of full-precision historical equality."
+  },
+  "reports": {
+    "conditioned": {
+      "dataset": "Flair-RSGen",
+      "pred_root": "/root/autodl-tmp/SAAF_release_candidate/outputs/verification/flair_fulltest.BioGRyIA/full_test",
+      "split": "test",
+      "num_requested": 8889,
+      "num_samples": 8889,
+      "num_failed": 0,
+      "threshold": 0.5,
+      "variant": "conditioned",
+      "first_failed": [],
+      "checkpoint_sha256": "3700e52443985946dd7722df8dd8b82dc2e242cabfdeabae6f7c71125a002356",
+      "mean_iou": 0.7322162205072912,
+      "std_iou": 0.2848954223855227,
+      "mean_precision": 0.7597517989897075,
+      "std_precision": 0.26984410878899356,
+      "mean_recall": 0.9289967427337406,
+      "std_recall": 0.1527198031875433,
+      "mean_f1": 0.8083177295722057,
+      "std_f1": 0.22935123722407302,
+      "mean_pred_area": 0.08247290860280262,
+      "mean_gt_area": 0.054195799298114244
+    },
+    "plain": {
+      "dataset": "Flair-RSGen",
+      "pred_root": "/root/autodl-tmp/SAAF_release_candidate/outputs/verification/flair_fulltest.BioGRyIA/plain_test",
+      "split": "test",
+      "num_requested": 8889,
+      "num_samples": 8889,
+      "num_failed": 0,
+      "threshold": 0.5,
+      "variant": "plain",
+      "first_failed": [],
+      "checkpoint_sha256": "8f69508fba370509502f45eafcc4e3abc830dca428ccd85440c93b288ea04209",
+      "mean_iou": 0.6613994339134966,
+      "std_iou": 0.3314172208310483,
+      "mean_precision": 0.6647845585668286,
+      "std_precision": 0.3301953187740314,
+      "mean_recall": 0.959847077531372,
+      "std_recall": 0.17043630883830577,
+      "mean_f1": 0.7407018397457694,
+      "std_f1": 0.28308004238769446,
+      "mean_pred_area": 0.09675735815234683,
+      "mean_gt_area": 0.054195799298114244
+    }
+  }
+}

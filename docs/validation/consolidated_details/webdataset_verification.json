@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "records": 8,
+  "metadata": {
+    "num_samples": 8,
+    "written_samples": 8,
+    "num_shards": 1,
+    "shard_size": 8,
+    "image_size": 224,
+    "prompt_mode": "templates",
+    "prompt_repeats": 1,
+    "zone_counts": {
+      "Z_SMOKE": 4
+    },
+    "class_counts": {
+      "building": 4,
+      "water": 4
+    },
+    "data_roots": [
+      "/root/autodl-tmp/SAAF_validation_all_20260915_v1/runs/check.syrbbx6m/synthetic_auxiliary"
+    ],
+    "note": "TCL domain-adaptation webdataset. No change_mask/M1/M2 is read."
+  }
+}

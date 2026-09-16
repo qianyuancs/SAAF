@@ -1,0 +1,59 @@
+{
+  "uploaded_archive_sha256": "427f39a72bb08f1725993c324f3827eabddfe0fb889efc6c8c5bc9d1dda55855",
+  "uploaded_name": "SAAF_remaining_audit_20260915T143758Z_nldddmwq.zip",
+  "previous_terminal_name": "SAAF_remaining_audit_20260915T143805Z_ylwgtrai.zip",
+  "same_report_run_confirmed": "/root/autodl-tmp/SAAF_validation_all_20260915_v1/runs/check.syrbbx6m",
+  "parsed_report_files": 85,
+  "yaml_content_with_json_extension": [
+    "TCL_SMOKE_ONLY/config.json"
+  ],
+  "functional_checks_verified": true,
+  "generation_backend_matches": {
+    "generation/diffusion.py": {
+      "normalized_text_equal": true,
+      "ast_equal": true
+    },
+    "generation/controlnet_inpaint.py": {
+      "normalized_text_equal": true,
+      "ast_equal": true
+    },
+    "generation/pipeline_inpaint.py": {
+      "normalized_text_equal": true,
+      "ast_equal": true
+    },
+    "src/flair.py": {
+      "normalized_text_equal": true,
+      "ast_equal": true
+    }
+  },
+  "previous_missing_utils_now_received": true,
+  "generation_frontend_status": "Not included. Original JSONL record 9624 shows locally modified try_text_to_img3.py in TDBi-RSGen; final revision is not established.",
+  "dependency_candidate_metadata_checks": [
+    {
+      "package": "accelerate",
+      "requirement": "huggingface-hub",
+      "candidate_hub": "0.17.3",
+      "satisfies_metadata": true
+    },
+    {
+      "package": "diffusers",
+      "requirement": "huggingface-hub (>=0.13.2)",
+      "candidate_hub": "0.17.3",
+      "satisfies_metadata": true
+    },
+    {
+      "package": "tokenizers",
+      "requirement": "huggingface_hub >=0.16.4, <0.18",
+      "candidate_hub": "0.17.3",
+      "satisfies_metadata": true
+    },
+    {
+      "package": "transformers",
+      "requirement": "huggingface-hub <1.0,>=0.16.4",
+      "candidate_hub": "0.17.3",
+      "satisfies_metadata": true
+    }
+  ],
+  "clean_environment_or_generation_execution": "NOT_PERFORMED",
+  "new_third_party_source_copied_to_public_candidate": false
+}

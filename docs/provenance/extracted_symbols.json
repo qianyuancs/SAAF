@@ -1,0 +1,49 @@
+[
+  {
+    "target": "saaf/models/student.py",
+    "source": "tdbi_tcl_pseudo_student_impl/tools/train_pseudo_student_spat_asymdice_tcl_names_fp32_v1.py",
+    "symbols": [
+      "TCLNameEmbedding",
+      "TCLNameConditionedPseudoStudent"
+    ],
+    "source_sha256": "08273b2adc8000f45302357ae7d236ac35d66c289afaae3d0fc0c705665fe6d6"
+  },
+  {
+    "target": "saaf/losses.py",
+    "source": "tdbi_tcl_pseudo_student_impl/tools/train_pseudo_student_spat_asymdice_tcl_names_fp32_v1.py",
+    "symbols": [
+      "_teacher_mask",
+      "fullmap_balanced_bce",
+      "foreground_semantic_ce",
+      "soft_dice_loss_from_logits",
+      "run_epoch_unified2loss"
+    ],
+    "source_sha256": "08273b2adc8000f45302357ae7d236ac35d66c289afaae3d0fc0c705665fe6d6"
+  },
+  {
+    "target": "saaf/metrics.py",
+    "source": "tdbi_tcl_pseudo_student_impl/tools/eval_pseudo_student_full_fast_empty100_correct_v2.py",
+    "symbols": [
+      "metrics"
+    ],
+    "source_sha256": "be0c03111449f6eb7880fae3bf275c1414123b6688b1179020cd01f369591135"
+  },
+  {
+    "target": "saaf/preprocessing.py",
+    "source": "tdbi_tcl_pseudo_student_impl/tdbi_student/data.py",
+    "symbols": [
+      "to_hwc",
+      "load_rgb_tif",
+      "image_tensor",
+      "load_score"
+    ],
+    "source_sha256": "64ffbca9f3970537d36315e5854e07f24f33582b2786db4ab36a15a52adc4a9f"
+  },
+  {
+    "target": "saaf/models/student.py",
+    "source": "tdbi_tcl_pseudo_student_impl/tools/train_matched_plain_student_v1.py",
+    "symbols": [
+      "CaptionBlindStudent"
+    ]
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "sample": "Z26_AA_IMG_028834",
+    "exact": true,
+    "threshold_mask_correct": true,
+    "nochange_zero": true,
+    "max_uint8_error": 0
+  },
+  {
+    "sample": "TDBI30K_IMG_037125",
+    "exact": true,
+    "threshold_mask_correct": true,
+    "nochange_zero": true,
+    "max_uint8_error": 0
+  },
+  {
+    "sample": "TDBI30K_IMG_036106",
+    "exact": true,
+    "threshold_mask_correct": true,
+    "nochange_zero": true,
+    "max_uint8_error": 0
+  },
+  {
+    "sample": "TDBI30K_IMG_025685",
+    "exact": true,
+    "threshold_mask_correct": true,
+    "nochange_zero": true,
+    "max_uint8_error": 0
+  },
+  {
+    "sample": "TDBI_NC_IMG_034815_NC",
+    "exact": true,
+    "threshold_mask_correct": true,
+    "nochange_zero": true,
+    "max_uint8_error": 0
+  },
+  {
+    "sample": "TDBI_NC_IMG_029291_NC",
+    "exact": true,
+    "threshold_mask_correct": true,
+    "nochange_zero": true,
+    "max_uint8_error": 0
+  }
+]

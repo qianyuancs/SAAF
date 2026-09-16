@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "checkpoint": "/root/autodl-tmp/SAAF_validation_all_20260915_v1/runs/check.syrbbx6m/TCL_SMOKE_ONLY/checkpoint.pth",
+  "checkpoint_sha256": "a224eba1395b13e57dad7555bded55acdb71c9915c4cad4e6892effd3078f92f",
+  "update_steps": 3,
+  "input": "synthetic smoke fixture only",
+  "not_a_paper_checkpoint": true
+}

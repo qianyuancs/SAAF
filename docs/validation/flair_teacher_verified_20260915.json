@@ -1,0 +1,98 @@
+{
+  "provenance": "Transcribed from experiment owner terminal output supplied in this conversation after running repair_saaf_text_table_resume_v1.py; not independently fetched from server.",
+  "server_report": "/root/autodl-tmp/SAAF_release_candidate/outputs/verification/flair_teacher.rm_t5f4m/final_results.json",
+  "server_resume_logs": "/root/autodl-tmp/SAAF_release_candidate/outputs/verification/flair_teacher.rm_t5f4m/resume_text_table.myiwpv32",
+  "report": {
+    "status": "PASS",
+    "torch": "1.13.1+cu117",
+    "numpy": "1.26.4",
+    "cuda_available": true,
+    "selected_samples": 6,
+    "original_vs_reorganized_exact": true,
+    "historical_cached_scores_exact": true,
+    "text_features_within_stated_tolerance": true,
+    "text_features": {
+      "source_emb.text_features": {
+        "shape": [
+          20,
+          512
+        ],
+        "max_abs_error": 0.0,
+        "exact": true,
+        "allclose_rtol1e_5_atol1e_6": true
+      },
+      "target_emb.text_features": {
+        "shape": [
+          20,
+          512
+        ],
+        "max_abs_error": 0.0,
+        "exact": true,
+        "allclose_rtol1e_5_atol1e_6": true
+      }
+    },
+    "samples": [
+      {
+        "sample": "Z26_AA_IMG_028834",
+        "is_nochange": false,
+        "original_vs_reorganized_max_uint8_error": 0,
+        "original_vs_reorganized_different_pixels": 0,
+        "cached_vs_reorganized_max_uint8_error": 0,
+        "cached_vs_reorganized_different_pixels": 0,
+        "training_threshold_mask_correct": true,
+        "nochange_zero_score_correct": true
+      },
+      {
+        "sample": "TDBI30K_IMG_037125",
+        "is_nochange": false,
+        "original_vs_reorganized_max_uint8_error": 0,
+        "original_vs_reorganized_different_pixels": 0,
+        "cached_vs_reorganized_max_uint8_error": 0,
+        "cached_vs_reorganized_different_pixels": 0,
+        "training_threshold_mask_correct": true,
+        "nochange_zero_score_correct": true
+      },
+      {
+        "sample": "TDBI30K_IMG_036106",
+        "is_nochange": false,
+        "original_vs_reorganized_max_uint8_error": 0,
+        "original_vs_reorganized_different_pixels": 0,
+        "cached_vs_reorganized_max_uint8_error": 0,
+        "cached_vs_reorganized_different_pixels": 0,
+        "training_threshold_mask_correct": true,
+        "nochange_zero_score_correct": true
+      },
+      {
+        "sample": "TDBI30K_IMG_025685",
+        "is_nochange": false,
+        "original_vs_reorganized_max_uint8_error": 0,
+        "original_vs_reorganized_different_pixels": 0,
+        "cached_vs_reorganized_max_uint8_error": 0,
+        "cached_vs_reorganized_different_pixels": 0,
+        "training_threshold_mask_correct": true,
+        "nochange_zero_score_correct": true
+      },
+      {
+        "sample": "TDBI_NC_IMG_034815_NC",
+        "is_nochange": true,
+        "original_vs_reorganized_max_uint8_error": 0,
+        "original_vs_reorganized_different_pixels": 0,
+        "cached_vs_reorganized_max_uint8_error": 0,
+        "cached_vs_reorganized_different_pixels": 0,
+        "training_threshold_mask_correct": true,
+        "nochange_zero_score_correct": true
+      },
+      {
+        "sample": "TDBI_NC_IMG_029291_NC",
+        "is_nochange": true,
+        "original_vs_reorganized_max_uint8_error": 0,
+        "original_vs_reorganized_different_pixels": 0,
+        "cached_vs_reorganized_max_uint8_error": 0,
+        "cached_vs_reorganized_different_pixels": 0,
+        "training_threshold_mask_correct": true,
+        "nochange_zero_score_correct": true
+      }
+    ],
+    "scope": "Six training samples and frozen class text table; not full teacher regeneration or TCL adaptation training. Cached scores lack a recorded TCL checkpoint hash; mismatches require investigation, not automatic regeneration."
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "planned_stages": 42,
+  "student_train_commands": 3,
+  "adaptation_commands": 1,
+  "scope": "Mocked planner simulation, not executed GPU verification"
+}

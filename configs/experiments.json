@@ -1,0 +1,27 @@
+{
+  "full": {
+    "teacher": "agreement",
+    "variant": "conditioned",
+    "sem_weight": 0.5
+  },
+  "semantic_conditioned": {
+    "teacher": "semantic",
+    "variant": "conditioned",
+    "sem_weight": 0.5
+  },
+  "agreement_plain": {
+    "teacher": "agreement",
+    "variant": "plain",
+    "sem_weight": 0.0
+  },
+  "semantic_plain": {
+    "teacher": "semantic",
+    "variant": "plain",
+    "sem_weight": 0.0
+  },
+  "conditioned_no_sem": {
+    "teacher": "agreement",
+    "variant": "conditioned",
+    "sem_weight": 0.0
+  }
+}
